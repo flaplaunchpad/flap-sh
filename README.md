@@ -7,7 +7,6 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/flap-sh/flap/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/flap-sh/flap/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-5B31FF?style=flat-square&labelColor=0C0A1A"></a>
   <a href="contracts"><img alt="Solidity 0.8.26" src="https://img.shields.io/badge/solidity-0.8.26-5B31FF?style=flat-square&logo=solidity&labelColor=0C0A1A"></a>
   <a href="https://book.getfoundry.sh"><img alt="Built with Foundry" src="https://img.shields.io/badge/built%20with-Foundry-D0FF00?style=flat-square&labelColor=0C0A1A"></a>
