@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="t d">
+<title id="t">Flap</title>
+<desc id="d">Flap monorepo: the on-chain token launch protocol. Contracts, vault and app UI, agent skills and docs. Supports BNB Chain, Base, X Layer, Monad and Robinhood Chain.</desc>
+<style>
+text{font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.glow1{animation:float1 14s ease-in-out infinite alternate}
+.glow2{animation:float2 17s ease-in-out infinite alternate}
+.chip{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+.fade{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.2s ease-out infinite}
+@keyframes float1{from{transform:translate(0,0)}to{transform:translate(90px,40px)}}
+@keyframes float2{from{transform:translate(0,0)}to{transform:translate(-110px,-30px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+.logo{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) .05s forwards}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+<defs>
+  <clipPath id="frame"><rect width="1280" height="440" rx="24"/></clipPath>
+  <filter id="logoGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#130E33" stroke-opacity="0.05"/>
+  </pattern>
+  <radialGradient id="g1"><stop offset="0" stop-color="#5B31FF" stop-opacity="0.35"/><stop offset="1" stop-color="#5B31FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#D0FF00" stop-opacity="0.16"/><stop offset="1" stop-color="#D0FF00" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fadeGrid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0.15"/></linearGradient>
+  <mask id="gridMask"><rect width="1280" height="440" fill="url(#fadeGrid)"/></mask>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B31FF" stop-opacity=".35"/><stop offset="1" stop-color="#5B31FF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5B31FF"/><stop offset="1" stop-color="#5B31FF"/></linearGradient>
+  <clipPath id="typeClip"><rect x="84" y="364" width="0" height="30">
+    <animate attributeName="width" dur="9.0s" repeatCount="indefinite" calcMode="discrete" values="0.0;9.6;19.2;28.9;38.5;48.1;57.7;67.3;77.0;86.6;96.2;105.8;115.4;125.1;134.7;144.3;153.9;163.5;173.2;182.8;192.4;202.0;211.6;221.3;230.9;240.5;250.1;259.7;269.4;279.0;279.0" keyTimes="0.0000;0.0145;0.0290;0.0434;0.0579;0.0724;0.0869;0.1014;0.1159;0.1303;0.1448;0.1593;0.1738;0.1883;0.2028;0.2172;0.2317;0.2462;0.2607;0.2752;0.2897;0.3041;0.3186;0.3331;0.3476;0.3621;0.3766;0.3910;0.4055;0.4200;1"/>
+  </rect></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="440" fill="#FBFAFF"/>
+  <ellipse class="glow1" cx="260" cy="40" rx="420" ry="260" fill="url(#g1)"/>
+  <ellipse class="glow2" cx="1120" cy="420" rx="380" ry="240" fill="url(#g2)"/>
+  <rect width="1280" height="440" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect x=".5" y=".5" width="1279" height="439" rx="23.5" fill="none" stroke="#E2DCFA"/>
+
+  <!-- badge -->
+  <g class="fade">
+    <rect x="72" y="50" width="246" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/>
+    <circle class="pulse" cx="92" cy="65" r="4" fill="#D0FF00"/>
+    <circle cx="92" cy="65" r="4" fill="#D0FF00"/>
+    <text x="106" y="70" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#5B5682">OPEN-SOURCE MONOREPO</text>
+  </g>
+
+  <!-- official mark -->
+  <g class="logo">
+    <rect x="76" y="106" width="88" height="88" rx="22" fill="#D0FF00" opacity=".32" filter="url(#logoGlow)">
+      <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values=".32;.18;.32" keyTimes="0;.5;1"/>
+    </rect>
+    <g transform="translate(72 102)"><animateTransform attributeName="transform" type="translate" additive="sum" dur="6s" repeatCount="indefinite" values="0 0;0 -5;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><g transform="scale(0.24000)"><rect width="400" height="400" rx="96" fill="#D0FF00"/><path fill="#5B31FF" d="M111.25 303.87C102.40 303.37 96.66 299.21 93.38 290.95C91.67 286.65 91.59 278.26 93.19 272.06C97.27 256.23 108.86 241.30 125.72 230.14C130.30 227.10 138.30 222.93 142.88 221.19C143.73 220.87 145.87 220.05 147.62 219.38C150.61 218.23 154.52 216.94 157.25 216.19C159.66 215.52 165.36 213.61 166.32 213.14C171.09 210.82 172.17 206.37 168.76 202.99C166.94 201.19 163.17 199.87 153.44 197.63C152.20 197.34 150.51 196.89 149.69 196.62C148.86 196.35 147.06 195.85 145.69 195.51C143.28 194.91 136.48 192.60 133.68 191.43C133.06 191.18 131.87 190.69 131.01 190.35C120.61 186.24 109.83 179.91 102.31 173.49C101.49 172.79 100.29 171.76 99.64 171.21C86.79 160.25 74.84 138.82 74.11 125.44C73.40 112.42 77.64 103.68 86.82 99.20C92.30 96.52 102.11 95.29 107.81 96.55C108.64 96.74 110.10 97.03 111.06 97.20C128.15 100.22 151.93 117.16 165.27 135.81C171.52 144.55 177.22 155.00 180.23 163.25C180.45 163.83 180.85 164.93 181.13 165.69C182.11 168.29 183.86 173.67 184.19 175.05C184.38 175.81 184.77 177.37 185.08 178.50C185.38 179.63 185.77 181.35 185.95 182.31C186.12 183.28 186.40 184.57 186.56 185.19C187.01 186.84 187.60 190.60 187.87 193.38C187.94 194.17 188.12 195.99 188.26 197.44C188.68 201.69 188.73 202.42 188.81 205.50C188.91 208.99 188.74 212.80 188.32 216.44C187.25 225.70 187.25 225.76 186.61 228.62C186.40 229.55 186.15 230.76 186.05 231.31C184.68 238.67 179.76 252.30 176.25 258.46C171.40 266.98 166.97 273.23 161.51 279.29C160.71 280.17 159.93 281.06 159.77 281.26C158.40 282.94 152.69 287.87 149.25 290.33C145.42 293.08 145.14 293.26 140.49 295.94C136.63 298.16 129.39 301.11 125.44 302.07C118.63 303.72 115.51 304.11 111.25 303.87Z"/><path fill="#5B31FF" d="M282.79 303.74C280.20 303.41 274.06 302.00 271.36 301.12C266.01 299.38 258.58 295.73 253.88 292.52C248.17 288.63 247.31 287.94 242.32 283.30C237.37 278.71 229.88 269.17 226.29 262.88C225.88 262.15 225.23 261.06 224.85 260.44C221.72 255.32 217.14 244.18 215.61 237.95C215.34 236.86 214.93 235.34 214.69 234.57C214.46 233.80 214.15 232.56 214.01 231.82C213.86 231.08 213.60 229.85 213.43 229.08C213.00 227.17 212.43 223.59 212.19 221.19C212.07 220.09 211.85 217.89 211.68 216.31C211.52 214.73 211.33 212.51 211.25 211.38C211.18 210.24 211.09 209.03 211.06 208.69C210.93 207.23 211.31 200.40 211.69 197.38C211.79 196.58 211.99 194.81 212.13 193.44C213.30 181.82 217.84 166.34 223.60 154.38C232.77 135.29 246.60 119.52 264.25 107.99C273.38 102.03 281.16 98.73 290.62 96.79C294.03 96.09 301.20 95.89 303.81 96.41C310.55 97.77 314.39 99.33 317.61 102.04C322.23 105.91 324.51 110.23 325.71 117.32C326.22 120.35 325.96 127.66 325.26 130.40C325.06 131.18 324.64 132.80 324.32 134.01C323.98 135.36 323.46 136.94 323.00 138.08C322.58 139.10 322.03 140.44 321.78 141.06C318.66 148.86 311.67 159.48 304.77 166.90C294.55 177.90 275.87 188.98 259.06 194.02C258.17 194.28 256.68 194.75 255.75 195.06C253.16 195.91 250.52 196.63 243.28 198.44C235.48 200.40 233.74 201.02 231.61 202.59C228.81 204.64 228.43 208.50 230.79 210.90C232.82 212.96 234.08 213.50 244.06 216.62C249.69 218.37 253.90 219.87 258.75 221.82C261.88 223.08 270.20 227.44 273.22 229.40C291.06 240.95 303.15 256.61 307.11 273.26C307.43 274.63 307.76 277.10 307.90 279.22C308.80 292.98 302.75 301.78 291.06 303.69C289.83 303.89 284.21 303.93 282.79 303.74Z"/></g></g>
+  </g>
+
+  <!-- title -->
+  <g class="fade" style="animation-delay:.08s">
+    <text x="192" y="184" font-size="96" font-weight="800" letter-spacing="-4" fill="#130E33">Flap<tspan fill="#5B31FF">.</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.18s">
+    <text x="72" y="244" font-size="27" font-weight="650" letter-spacing="-.4" fill="#130E33">The on-chain token launch protocol.</text>
+    <text x="72" y="274" font-size="17" fill="#5B5682">Contracts, vault and app UIs, agent skills and docs, in one repository.</text>
+  </g>
+  <g class="chip" style="animation-delay:0.35s"><rect x="72" y="298" width="101" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/><text x="122.5" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B5682">BNB Chain</text></g><g class="chip" style="animation-delay:0.47s"><rect x="183" y="298" width="61" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/><text x="213.5" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B5682">Base</text></g><g class="chip" style="animation-delay:0.59s"><rect x="254" y="298" width="85" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/><text x="296.5" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B5682">X Layer</text></g><g class="chip" style="animation-delay:0.71s"><rect x="349" y="298" width="69" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/><text x="383.5" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B5682">Monad</text></g><g class="chip" style="animation-delay:0.83s"><rect x="428" y="298" width="148" height="30" rx="15" fill="#F1EDFF" stroke="#E2DCFA"/><text x="502.0" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5B5682">Robinhood Chain</text></g>
+
+  <!-- terminal -->
+  <g class="fade" style="animation-delay:.9s">
+    <rect x="72" y="356" width="420" height="46" rx="12" fill="#FFFFFF" stroke="#E2DCFA"/>
+    <text class="mono" x="84" y="385" font-size="16" fill="#130E33" clip-path="url(#typeClip)">
+      <tspan fill="#4A6200">$</tspan> make bootstrap <tspan fill="#8F8AB2">&amp;&amp;</tspan> make test</text>
+    <rect y="370" width="9" height="20" rx="1.5" fill="#5B31FF">
+      <animate attributeName="x" dur="9.0s" repeatCount="indefinite" calcMode="discrete" values="84.0;93.6;103.2;112.9;122.5;132.1;141.7;151.3;161.0;170.6;180.2;189.8;199.4;209.1;218.7;228.3;237.9;247.5;257.2;266.8;276.4;286.0;295.6;305.3;314.9;324.5;334.1;343.7;353.4;363.0;363.0" keyTimes="0.0000;0.0145;0.0290;0.0434;0.0579;0.0724;0.0869;0.1014;0.1159;0.1303;0.1448;0.1593;0.1738;0.1883;0.2028;0.2172;0.2317;0.2462;0.2607;0.2752;0.2897;0.3041;0.3186;0.3331;0.3476;0.3621;0.3766;0.3910;0.4055;0.4200;1"/>
+      <animate attributeName="opacity" dur="1.05s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.5;.55;1"/>
+    </rect>
+  </g>
+
+  <!-- curve card -->
+  <g class="fade" style="animation-delay:.3s">
+    <rect x="780" y="58" width="424" height="324" rx="20" fill="#FFFFFF" stroke="#E2DCFA"/>
+    <text x="808" y="94" font-size="14" font-weight="700" fill="#130E33">Bonding curve</text>
+    <text x="1176" y="94" font-size="12.5" text-anchor="end" fill="#8F8AB2" class="mono">BNB Chain</text>
+    <line x1="812" y1="302" x2="1172" y2="302" stroke="#E2DCFA"/>
+    <rect x="1100.0" y="116" width="72.0" height="186" fill="#D0FF00" fill-opacity=".08"/>
+    <line x1="1100.0" y1="116" x2="1100.0" y2="302" stroke="#4A6200" stroke-dasharray="4 4"/>
+    <text x="1108.0" y="134" font-size="11.5" font-weight="700" fill="#4A6200">DEX</text>
+    <text x="1108.0" y="149" font-size="11" fill="#8F8AB2">at 80%</text>
+    <path d="M812.00,289.52 L814.40,289.37 L816.80,289.21 L819.20,289.06 L821.60,288.90 L824.00,288.73 L826.40,288.57 L828.80,288.40 L831.20,288.23 L833.60,288.05 L836.00,287.87 L838.40,287.69 L840.80,287.50 L843.20,287.31 L845.60,287.12 L848.00,286.92 L850.40,286.72 L852.80,286.51 L855.20,286.30 L857.60,286.09 L860.00,285.87 L862.40,285.65 L864.80,285.42 L867.20,285.19 L869.60,284.95 L872.00,284.71 L874.40,284.46 L876.80,284.20 L879.20,283.95 L881.60,283.68 L884.00,283.41 L886.40,283.13 L888.80,282.85 L891.20,282.56 L893.60,282.27 L896.00,281.97 L898.40,281.66 L900.80,281.34 L903.20,281.02 L905.60,280.68 L908.00,280.34 L910.40,280.00 L912.80,279.64 L915.20,279.28 L917.60,278.90 L920.00,278.52 L922.40,278.13 L924.80,277.72 L927.20,277.31 L929.60,276.89 L932.00,276.45 L934.40,276.01 L936.80,275.55 L939.20,275.08 L941.60,274.60 L944.00,274.10 L946.40,273.59 L948.80,273.07 L951.20,272.53 L953.60,271.98 L956.00,271.41 L958.40,270.82 L960.80,270.22 L963.20,269.60 L965.60,268.96 L968.00,268.30 L970.40,267.63 L972.80,266.93 L975.20,266.21 L977.60,265.47 L980.00,264.70 L982.40,263.92 L984.80,263.10 L987.20,262.26 L989.60,261.39 L992.00,260.50 L994.40,259.57 L996.80,258.61 L999.20,257.62 L1001.60,256.60 L1004.00,255.53 L1006.40,254.43 L1008.80,253.30 L1011.20,252.12 L1013.60,250.89 L1016.00,249.62 L1018.40,248.31 L1020.80,246.94 L1023.20,245.52 L1025.60,244.05 L1028.00,242.51 L1030.40,240.92 L1032.80,239.25 L1035.20,237.53 L1037.60,235.72 L1040.00,233.84 L1042.40,231.89 L1044.80,229.84 L1047.20,227.70 L1049.60,225.47 L1052.00,223.14 L1054.40,220.69 L1056.80,218.13 L1059.20,215.45 L1061.60,212.64 L1064.00,209.69 L1066.40,206.59 L1068.80,203.33 L1071.20,199.90 L1073.60,196.29 L1076.00,192.49 L1078.40,188.47 L1080.80,184.24 L1083.20,179.75 L1085.60,175.01 L1088.00,169.99 L1090.40,164.66 L1092.80,159.01 L1095.20,152.99 L1097.60,146.59 L1100.00,139.77 L1100.00,302.00 L812.00,302.00 Z" fill="url(#area)" opacity="0">
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.5;.9;1"/>
+    </path>
+    <path id="heroCurve" d="M812.00,289.52 L814.40,289.37 L816.80,289.21 L819.20,289.06 L821.60,288.90 L824.00,288.73 L826.40,288.57 L828.80,288.40 L831.20,288.23 L833.60,288.05 L836.00,287.87 L838.40,287.69 L840.80,287.50 L843.20,287.31 L845.60,287.12 L848.00,286.92 L850.40,286.72 L852.80,286.51 L855.20,286.30 L857.60,286.09 L860.00,285.87 L862.40,285.65 L864.80,285.42 L867.20,285.19 L869.60,284.95 L872.00,284.71 L874.40,284.46 L876.80,284.20 L879.20,283.95 L881.60,283.68 L884.00,283.41 L886.40,283.13 L888.80,282.85 L891.20,282.56 L893.60,282.27 L896.00,281.97 L898.40,281.66 L900.80,281.34 L903.20,281.02 L905.60,280.68 L908.00,280.34 L910.40,280.00 L912.80,279.64 L915.20,279.28 L917.60,278.90 L920.00,278.52 L922.40,278.13 L924.80,277.72 L927.20,277.31 L929.60,276.89 L932.00,276.45 L934.40,276.01 L936.80,275.55 L939.20,275.08 L941.60,274.60 L944.00,274.10 L946.40,273.59 L948.80,273.07 L951.20,272.53 L953.60,271.98 L956.00,271.41 L958.40,270.82 L960.80,270.22 L963.20,269.60 L965.60,268.96 L968.00,268.30 L970.40,267.63 L972.80,266.93 L975.20,266.21 L977.60,265.47 L980.00,264.70 L982.40,263.92 L984.80,263.10 L987.20,262.26 L989.60,261.39 L992.00,260.50 L994.40,259.57 L996.80,258.61 L999.20,257.62 L1001.60,256.60 L1004.00,255.53 L1006.40,254.43 L1008.80,253.30 L1011.20,252.12 L1013.60,250.89 L1016.00,249.62 L1018.40,248.31 L1020.80,246.94 L1023.20,245.52 L1025.60,244.05 L1028.00,242.51 L1030.40,240.92 L1032.80,239.25 L1035.20,237.53 L1037.60,235.72 L1040.00,233.84 L1042.40,231.89 L1044.80,229.84 L1047.20,227.70 L1049.60,225.47 L1052.00,223.14 L1054.40,220.69 L1056.80,218.13 L1059.20,215.45 L1061.60,212.64 L1064.00,209.69 L1066.40,206.59 L1068.80,203.33 L1071.20,199.90 L1073.60,196.29 L1076.00,192.49 L1078.40,188.47 L1080.80,184.24 L1083.20,179.75 L1085.60,175.01 L1088.00,169.99 L1090.40,164.66 L1092.80,159.01 L1095.20,152.99 L1097.60,146.59 L1100.00,139.77" fill="none" stroke="url(#stroke)" stroke-width="3.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" values="1;0;0;1" keyTimes="0;.5;.9;1"/>
+    </path>
+    <circle r="6.5" fill="#D0FF00" stroke="#FFFFFF" stroke-width="3">
+      <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;.5;.9;1" calcMode="linear"><mpath href="#heroCurve"/></animateMotion>
+    </circle>
+    <text x="812" y="328" font-size="11.5" fill="#8F8AB2">0%</text>
+    <text x="1172" y="328" text-anchor="end" font-size="11.5" fill="#8F8AB2">100% sold</text>
+    <text class="mono" x="808" y="354" font-size="13.5" fill="#5B5682">(x + h)(y + r) = K</text>
+    <text x="1176" y="354" text-anchor="end" font-size="12.5" fill="#8F8AB2">≈16 BNB to migrate</text>
+  </g>
+</g>
+</svg>
