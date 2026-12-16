@@ -1,0 +1,20 @@
+# Compiles the README examples against the interfaces shipped in contracts/vault-example
+# and the generated address library in deployments/generated.
+[profile.default]
+src = "solidity"
+script = "script"
+out = "out"
+cache_path = "cache"
+libs = ["../contracts/vault-example/lib"]
+solc_version = "0.8.26"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+allow_paths = ["../contracts/vault-example", "../deployments"]
+remappings = [
+  "forge-std/=../contracts/vault-example/lib/forge-std/src/",
+  "@flap/=../contracts/vault-example/src/flap/",
+  "@flap-addresses/=../deployments/generated/",
+  "@openzeppelin/=../contracts/vault-example/lib/openzeppelin-contracts/contracts/",
+  "@openzeppelin-contracts-upgradeable/=../contracts/vault-example/lib/openzeppelin-contracts-upgradeable/contracts/",
+]
