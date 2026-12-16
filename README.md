@@ -1,8 +1,8 @@
 <a href="https://flap.sh">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/hero-light.svg">
-    <img alt="Flap: the on-chain token launch protocol. Contracts, vault and app UIs, agent skills and docs in one repository." src=".github/assets/hero-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg">
+    <img alt="Flap: the on-chain token launch protocol. Contracts, vault and app UIs, agent skills and docs in one repository." src="docs/assets/hero-light.svg" width="100%">
   </picture>
 </a>
 
@@ -169,8 +169,8 @@ A constant-product curve with virtual reserves, `(x + h)(y + r) = K`. Buyers tra
 fixed 1 B supply is sold; the remaining tokens and the quote reserve then become DEX liquidity.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/bonding-curve-dark.svg">
-  <img alt="Flap bonding curve on BNB Chain: FDV rises from 5.55 BNB at launch to 72.1 BNB at 80% sold, when about 16 BNB has been raised and the token migrates to PancakeSwap." src=".github/assets/bonding-curve-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bonding-curve-dark.svg">
+  <img alt="Flap bonding curve on BNB Chain: FDV rises from 5.55 BNB at launch to 72.1 BNB at 80% sold, when about 16 BNB has been raised and the token migrates to PancakeSwap." src="docs/assets/bonding-curve-light.svg" width="100%">
 </picture>
 
 <details>
@@ -194,8 +194,8 @@ while on the curve ([PreBond tax](docs/bonding-curve/prebond-tax.md)). Full hist
 ### Tax tokens and vaults
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/tax-flow-dark.svg">
-  <img alt="Tax revenue flow: buys and sells pay tax to the tax processor, which takes the protocol fee and optional commission, then splits the rest between vault or marketing, dividends, burn and liquidity." src=".github/assets/tax-flow-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/tax-flow-dark.svg">
+  <img alt="Tax revenue flow: buys and sells pay tax to the tax processor, which takes the protocol fee and optional commission, then splits the rest between vault or marketing, dividends, burn and liquidity." src="docs/assets/tax-flow-light.svg" width="100%">
 </picture>
 
 <details>
