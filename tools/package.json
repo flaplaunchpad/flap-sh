@@ -1,0 +1,16 @@
+{
+  "name": "@flap/monorepo-tools",
+  "private": true,
+  "type": "module",
+  "description": "Repository tooling: address registry validation and code generation.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "addresses:check": "node check-addresses.mjs",
+    "addresses:fix": "node check-addresses.mjs --write",
+    "addresses:gen": "node gen-addresses.mjs",
+    "docs:links": "node check-doc-links.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
