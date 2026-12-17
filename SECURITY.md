@@ -17,8 +17,6 @@ We aim to acknowledge reports within 72 hours.
 - Deployed Flap protocol and infrastructure contracts listed in [docs/contract-addresses.md](docs/contract-addresses.md).
 - Code in this repository.
 
-The contracts under `contracts/` are **reference examples**. Third-party vaults and launcher factories built from them are the
-responsibility of their authors until they pass Flap's audit; unaudited factories are shown with a risk warning on Flap.
 
 ## Upgrade authority
 
