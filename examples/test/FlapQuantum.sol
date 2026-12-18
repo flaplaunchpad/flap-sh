@@ -16,6 +16,11 @@ pragma solidity ^0.8.26;
  * Production Wallet:
  *
  * 0xceccc7ec981aa722a6704e35dd70bb3170ef35f3
+ * 
+ * 
+ * Canonical Test:
+ * 
+ * 0x04150a5ec753ba7ce9abbae396df0cbba43e7777
  *
  * MOTIVATION
  *
