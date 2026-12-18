@@ -78,7 +78,7 @@ Flap App, agent skills, a typed address registry and the complete developer docu
 ## ⚡ Quick start
 
 ```bash
-git clone --recurse-submodules https://github.com/flap-sh/flap.git && cd flap
+git clone --recurse-submodules https://github.com/flaplaunchpad/flap-sh && cd flap
 make bootstrap   # submodules + node dependencies
 make build       # compile every Foundry project
 make test        # run the Foundry test suites
